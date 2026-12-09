@@ -10,6 +10,7 @@ def print_hi(name):
 
 def print_bye(name):
     print(f'Bye {name}')
+    a = 'hello'
 
 
 if __name__ == '__main__':
